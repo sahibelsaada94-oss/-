@@ -1,0 +1,1494 @@
+{
+  "activeOrgId": "org_najd_coffee",
+  "organizations": [
+    {
+      "id": "org_najd_coffee",
+      "name": "محمصة ومقهى نجد المختص",
+      "activityType": "specialty_coffee",
+      "activityLabel": "تحميص وتوريد القهوة المختصة",
+      "vatNumber": "310456789000003",
+      "maxDiscountPct": 10,
+      "vatRate": 0.15,
+      "currency": "SAR",
+      "exchangeRates": {
+        "SAR": 1,
+        "USD": 3.75,
+        "EUR": 4.05
+      },
+      "city": "الرياض",
+      "phone": "+966 11 456 7890",
+      "email": "finance@najdroastery.sa",
+      "address": "طريق الملك فهد، حي العليا، الرياض",
+      "website": "najdroastery.sa",
+      "logoDataUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22128%22%20height%3D%22128%22%20viewBox%3D%220%200%20128%20128%22%3E%3Crect%20width%3D%22128%22%20height%3D%22128%22%20rx%3D%2224%22%20fill%3D%22%23065f46%22%2F%3E%3Crect%20x%3D%228%22%20y%3D%228%22%20width%3D%22112%22%20height%3D%22112%22%20rx%3D%2218%22%20fill%3D%22none%22%20stroke%3D%22%2334d399%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M64%2026c-17%200-30%2014-30%2033%200%2021%2014%2039%2030%2043%2016-4%2030-22%2030-43%200-19-13-33-30-33z%22%20fill%3D%22%23ecfdf5%22%2F%3E%3Cpath%20d%3D%22M65%2030c-7%2013-7%2025%200%2036%207%2011%207%2021%200%2032%22%20fill%3D%22none%22%20stroke%3D%22%23065f46%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2292%22%20cy%3D%2236%22%20r%3D%227%22%20fill%3D%22%23fbbf24%22%2F%3E%3C%2Fsvg%3E",
+      "historicalMonthlyBenchmarks": [
+        {
+          "monthKey": "2025-01",
+          "salesSar": 3180,
+          "purchasesSar": 2050,
+          "gatewayFeesSar": 132
+        },
+        {
+          "monthKey": "2025-02",
+          "salesSar": 3050,
+          "purchasesSar": 1980,
+          "gatewayFeesSar": 126
+        },
+        {
+          "monthKey": "2025-03",
+          "salesSar": 3420,
+          "purchasesSar": 2190,
+          "gatewayFeesSar": 141
+        },
+        {
+          "monthKey": "2025-04",
+          "salesSar": 3290,
+          "purchasesSar": 2120,
+          "gatewayFeesSar": 136
+        },
+        {
+          "monthKey": "2025-05",
+          "salesSar": 3360,
+          "purchasesSar": 2160,
+          "gatewayFeesSar": 139
+        },
+        {
+          "monthKey": "2025-06",
+          "salesSar": 3120,
+          "purchasesSar": 2020,
+          "gatewayFeesSar": 129
+        },
+        {
+          "monthKey": "2025-07",
+          "salesSar": 2980,
+          "purchasesSar": 1940,
+          "gatewayFeesSar": 124
+        },
+        {
+          "monthKey": "2025-08",
+          "salesSar": 3150,
+          "purchasesSar": 2040,
+          "gatewayFeesSar": 130
+        },
+        {
+          "monthKey": "2025-09",
+          "salesSar": 3480,
+          "purchasesSar": 2210,
+          "gatewayFeesSar": 144
+        },
+        {
+          "monthKey": "2025-10",
+          "salesSar": 3690,
+          "purchasesSar": 2340,
+          "gatewayFeesSar": 152
+        },
+        {
+          "monthKey": "2025-11",
+          "salesSar": 3810,
+          "purchasesSar": 2420,
+          "gatewayFeesSar": 158
+        },
+        {
+          "monthKey": "2025-12",
+          "salesSar": 3920,
+          "purchasesSar": 2480,
+          "gatewayFeesSar": 165
+        },
+        {
+          "monthKey": "2026-01",
+          "salesSar": 3740,
+          "purchasesSar": 2290,
+          "gatewayFeesSar": 155
+        },
+        {
+          "monthKey": "2026-02",
+          "salesSar": 3610,
+          "purchasesSar": 2210,
+          "gatewayFeesSar": 149
+        },
+        {
+          "monthKey": "2026-03",
+          "salesSar": 3980,
+          "purchasesSar": 2410,
+          "gatewayFeesSar": 164
+        },
+        {
+          "monthKey": "2026-04",
+          "salesSar": 3890,
+          "purchasesSar": 2360,
+          "gatewayFeesSar": 160
+        },
+        {
+          "monthKey": "2026-05",
+          "salesSar": 4050,
+          "purchasesSar": 2440,
+          "gatewayFeesSar": 167
+        },
+        {
+          "monthKey": "2026-06",
+          "salesSar": 3820,
+          "purchasesSar": 2320,
+          "gatewayFeesSar": 158
+        },
+        {
+          "monthKey": "2026-07",
+          "salesSar": 3680,
+          "purchasesSar": 2240,
+          "gatewayFeesSar": 152
+        },
+        {
+          "monthKey": "2026-08",
+          "salesSar": 3940,
+          "purchasesSar": 2360,
+          "gatewayFeesSar": 162
+        },
+        {
+          "monthKey": "2026-09",
+          "salesSar": 4210,
+          "purchasesSar": 2480,
+          "gatewayFeesSar": 174
+        },
+        {
+          "monthKey": "2026-10",
+          "salesSar": 4460,
+          "purchasesSar": 2610,
+          "gatewayFeesSar": 185
+        },
+        {
+          "monthKey": "2026-11",
+          "salesSar": 4620,
+          "purchasesSar": 2680,
+          "gatewayFeesSar": 192
+        }
+      ],
+      "expenseBudgets": [
+        {
+          "id": "bgt_najd_coffee",
+          "name": "البن الأخضر والمواد الخام",
+          "monthlyLimitSar": 1750,
+          "sourceType": "purchases",
+          "keywords": [
+            "بن",
+            "قهوة",
+            "يرغاتشيف",
+            "كولومبية",
+            "الرواد",
+            "itm_eth",
+            "itm_col"
+          ]
+        },
+        {
+          "id": "bgt_najd_pack",
+          "name": "التغليف والأكواب والأغطية",
+          "monthlyLimitSar": 1800,
+          "sourceType": "purchases",
+          "keywords": [
+            "أكواب",
+            "أغطية",
+            "تغليف",
+            "الخليج",
+            "itm_cup",
+            "itm_lid"
+          ]
+        },
+        {
+          "id": "bgt_najd_dairy",
+          "name": "الألبان ومستلزمات المشروبات",
+          "monthlyLimitSar": 1600,
+          "sourceType": "purchases",
+          "keywords": [
+            "حليب",
+            "ألبان",
+            "باريستا",
+            "تلال",
+            "itm_milk"
+          ]
+        },
+        {
+          "id": "bgt_najd_fees",
+          "name": "عمولات بوابات الدفع وضريبتها",
+          "monthlyLimitSar": 450,
+          "sourceType": "gateway_fees",
+          "keywords": [
+            "مدى",
+            "تابي",
+            "تمارا",
+            "عمولات",
+            "بوابات"
+          ]
+        },
+        {
+          "id": "bgt_najd_opex",
+          "name": "إيجار المحمصة والمصاريف التشغيلية",
+          "monthlyLimitSar": 3200,
+          "sourceType": "operating",
+          "keywords": [
+            "إيجار",
+            "تشغيلية",
+            "كهرباء",
+            "رواتب",
+            "صيانة"
+          ],
+          "manualActualSar": 1850
+        }
+      ],
+      "whatsappReportSchedule": {
+        "enabled": true,
+        "cfoName": "خالد السبيعي (المدير المالي)",
+        "cfoPhone": "+966501234567",
+        "frequency": "daily",
+        "dayOfWeek": 0,
+        "sendTime": "08:30",
+        "timezone": "Asia/Riyadh",
+        "sections": {
+          "includeSalesSummary": true,
+          "includePurchasesAndAlerts": true,
+          "includeReconciliationStatus": true,
+          "includeBudgetBurnRate": true
+        },
+        "lastSentAt": "2026-12-06T05:30:00Z",
+        "lastStatus": "recorded_preview"
+      }
+    },
+    {
+      "id": "org_rekaz_tech",
+      "name": "متجر ركاز للإلكترونيات",
+      "activityType": "electronics_retail",
+      "activityLabel": "تجارة الأجهزة والملحقات الذكية",
+      "vatNumber": "310998877600003",
+      "maxDiscountPct": 8,
+      "vatRate": 0.15,
+      "currency": "SAR",
+      "exchangeRates": {
+        "SAR": 1,
+        "USD": 3.75,
+        "EUR": 4.05
+      },
+      "city": "جدة",
+      "phone": "+966 12 654 3210",
+      "email": "accounts@rekaztech.sa",
+      "address": "شارع التحلية، حي الروضة، جدة",
+      "website": "rekaztech.sa",
+      "logoDataUrl": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22128%22%20height%3D%22128%22%20viewBox%3D%220%200%20128%20128%22%3E%3Crect%20width%3D%22128%22%20height%3D%22128%22%20rx%3D%2224%22%20fill%3D%22%230f172a%22%2F%3E%3Crect%20x%3D%228%22%20y%3D%228%22%20width%3D%22112%22%20height%3D%22112%22%20rx%3D%2218%22%20fill%3D%22none%22%20stroke%3D%22%2310b981%22%20stroke-opacity%3D%220.5%22%20stroke-width%3D%222%22%2F%3E%3Cpolygon%20points%3D%2264%2C22%20102%2C44%20102%2C84%2064%2C106%2026%2C84%2026%2C44%22%20fill%3D%22none%22%20stroke%3D%22%2334d399%22%20stroke-width%3D%225%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpolygon%20points%3D%2264%2C40%2086%2C53%2086%2C75%2064%2C88%2042%2C75%2042%2C53%22%20fill%3D%22%2310b981%22%2F%3E%3Ccircle%20cx%3D%2264%22%20cy%3D%2264%22%20r%3D%229%22%20fill%3D%22%23ffffff%22%2F%3E%3C%2Fsvg%3E",
+      "historicalMonthlyBenchmarks": [
+        {
+          "monthKey": "2025-01",
+          "salesSar": 5400,
+          "purchasesSar": 3750,
+          "gatewayFeesSar": 185
+        },
+        {
+          "monthKey": "2025-02",
+          "salesSar": 5150,
+          "purchasesSar": 3580,
+          "gatewayFeesSar": 176
+        },
+        {
+          "monthKey": "2025-03",
+          "salesSar": 5800,
+          "purchasesSar": 3990,
+          "gatewayFeesSar": 198
+        },
+        {
+          "monthKey": "2025-04",
+          "salesSar": 5620,
+          "purchasesSar": 3880,
+          "gatewayFeesSar": 191
+        },
+        {
+          "monthKey": "2025-05",
+          "salesSar": 6100,
+          "purchasesSar": 4180,
+          "gatewayFeesSar": 208
+        },
+        {
+          "monthKey": "2025-06",
+          "salesSar": 5900,
+          "purchasesSar": 4050,
+          "gatewayFeesSar": 201
+        },
+        {
+          "monthKey": "2025-07",
+          "salesSar": 6250,
+          "purchasesSar": 4280,
+          "gatewayFeesSar": 212
+        },
+        {
+          "monthKey": "2025-08",
+          "salesSar": 6420,
+          "purchasesSar": 4390,
+          "gatewayFeesSar": 218
+        },
+        {
+          "monthKey": "2025-09",
+          "salesSar": 6890,
+          "purchasesSar": 4680,
+          "gatewayFeesSar": 234
+        },
+        {
+          "monthKey": "2025-10",
+          "salesSar": 7120,
+          "purchasesSar": 4810,
+          "gatewayFeesSar": 242
+        },
+        {
+          "monthKey": "2025-11",
+          "salesSar": 7950,
+          "purchasesSar": 5340,
+          "gatewayFeesSar": 270
+        },
+        {
+          "monthKey": "2025-12",
+          "salesSar": 7600,
+          "purchasesSar": 5120,
+          "gatewayFeesSar": 258
+        },
+        {
+          "monthKey": "2026-01",
+          "salesSar": 6450,
+          "purchasesSar": 4320,
+          "gatewayFeesSar": 219
+        },
+        {
+          "monthKey": "2026-02",
+          "salesSar": 6180,
+          "purchasesSar": 4160,
+          "gatewayFeesSar": 210
+        },
+        {
+          "monthKey": "2026-03",
+          "salesSar": 6940,
+          "purchasesSar": 4620,
+          "gatewayFeesSar": 236
+        },
+        {
+          "monthKey": "2026-04",
+          "salesSar": 6720,
+          "purchasesSar": 4480,
+          "gatewayFeesSar": 228
+        },
+        {
+          "monthKey": "2026-05",
+          "salesSar": 7240,
+          "purchasesSar": 4790,
+          "gatewayFeesSar": 246
+        },
+        {
+          "monthKey": "2026-06",
+          "salesSar": 7050,
+          "purchasesSar": 4660,
+          "gatewayFeesSar": 240
+        },
+        {
+          "monthKey": "2026-07",
+          "salesSar": 7420,
+          "purchasesSar": 4890,
+          "gatewayFeesSar": 252
+        },
+        {
+          "monthKey": "2026-08",
+          "salesSar": 7680,
+          "purchasesSar": 5040,
+          "gatewayFeesSar": 261
+        },
+        {
+          "monthKey": "2026-09",
+          "salesSar": 8150,
+          "purchasesSar": 5320,
+          "gatewayFeesSar": 277
+        },
+        {
+          "monthKey": "2026-10",
+          "salesSar": 8490,
+          "purchasesSar": 5510,
+          "gatewayFeesSar": 288
+        },
+        {
+          "monthKey": "2026-11",
+          "salesSar": 9240,
+          "purchasesSar": 5980,
+          "gatewayFeesSar": 314
+        }
+      ],
+      "expenseBudgets": [
+        {
+          "id": "bgt_rkz_tech",
+          "name": "الأجهزة والملحقات التقنية",
+          "monthlyLimitSar": 4800,
+          "sourceType": "purchases",
+          "keywords": [
+            "موزع",
+            "USB",
+            "شاحن",
+            "سماعة",
+            "التقنية",
+            "itm_hub",
+            "itm_chg",
+            "itm_aud"
+          ]
+        },
+        {
+          "id": "bgt_rkz_fees",
+          "name": "عمولات بوابات الدفع وضريبتها",
+          "monthlyLimitSar": 400,
+          "sourceType": "gateway_fees",
+          "keywords": [
+            "مدى",
+            "تابي",
+            "تمارا",
+            "عمولات",
+            "بوابات"
+          ]
+        },
+        {
+          "id": "bgt_rkz_opex",
+          "name": "إيجار المعرض والمصاريف التشغيلية",
+          "monthlyLimitSar": 5000,
+          "sourceType": "operating",
+          "keywords": [
+            "إيجار",
+            "تشغيلية",
+            "كهرباء",
+            "رواتب",
+            "صيانة"
+          ],
+          "manualActualSar": 2400
+        }
+      ],
+      "whatsappReportSchedule": {
+        "enabled": true,
+        "cfoName": "نورة الغامدي (المديرة المالية)",
+        "cfoPhone": "+966559876543",
+        "frequency": "weekly",
+        "dayOfWeek": 4,
+        "sendTime": "09:00",
+        "timezone": "Asia/Riyadh",
+        "sections": {
+          "includeSalesSummary": true,
+          "includePurchasesAndAlerts": true,
+          "includeReconciliationStatus": true,
+          "includeBudgetBurnRate": true
+        }
+      }
+    }
+  ],
+  "parties": [
+    {
+      "id": "sup_rawad",
+      "orgId": "org_najd_coffee",
+      "type": "supplier",
+      "name": "شركة الرواد للبن الأخضر",
+      "phone": "+966501122334",
+      "vatNumber": "300112233400003"
+    },
+    {
+      "id": "sup_khaleej",
+      "orgId": "org_najd_coffee",
+      "type": "supplier",
+      "name": "مصنع الخليج للتغليف",
+      "phone": "+966552233445",
+      "vatNumber": "300998811200003"
+    },
+    {
+      "id": "sup_tilal",
+      "orgId": "org_najd_coffee",
+      "type": "supplier",
+      "name": "مؤسسة تلال الألبان",
+      "phone": "+966543344556",
+      "vatNumber": "310887766500003"
+    },
+    {
+      "id": "sup_sharq_roast",
+      "orgId": "org_najd_coffee",
+      "type": "supplier",
+      "name": "شركة الشرق لمعدات التحميص والصيانة",
+      "phone": "+966506677881",
+      "vatNumber": "300665544300003",
+      "notes": "توريد قطع غيار المحامص وصيانة دورية"
+    },
+    {
+      "id": "sup_nakheel_log",
+      "orgId": "org_najd_coffee",
+      "type": "supplier",
+      "name": "مؤسسة النخيل للتبريد والخدمات اللوجستية",
+      "phone": "+966549911223",
+      "vatNumber": "300776655400003",
+      "notes": "نقل مبرد وسلاسل إمداد الرياض"
+    },
+    {
+      "id": "cus_sahab",
+      "orgId": "org_najd_coffee",
+      "type": "customer",
+      "name": "مقهى السحاب",
+      "phone": "+966508877661",
+      "notes": "عميل جملة شهري - الرياض"
+    },
+    {
+      "id": "cus_fahad",
+      "orgId": "org_najd_coffee",
+      "type": "customer",
+      "name": "فهد الدوسري",
+      "phone": "+966559988772"
+    },
+    {
+      "id": "cus_sara",
+      "orgId": "org_najd_coffee",
+      "type": "customer",
+      "name": "سارة القحطاني",
+      "phone": "+966534455667"
+    },
+    {
+      "id": "sup_dist_riyadh",
+      "orgId": "org_rekaz_tech",
+      "type": "supplier",
+      "name": "موزع التقنية الحديثة - جدة",
+      "phone": "+966507766551",
+      "vatNumber": "300445566700003"
+    },
+    {
+      "id": "cus_ofoq",
+      "orgId": "org_rekaz_tech",
+      "type": "customer",
+      "name": "شركة أفق للأعمال",
+      "phone": "+966556677889"
+    }
+  ],
+  "items": [
+    {
+      "id": "itm_eth",
+      "orgId": "org_najd_coffee",
+      "sku": "COF-ETH-1KG",
+      "name": "حبوب قهوة إثيوبية يرغاتشيف 1 كجم",
+      "unit": "كيس",
+      "sellingPrice": 120,
+      "minAllowedPrice": 108,
+      "lastPurchaseCost": 68,
+      "lastPurchaseQty": 20,
+      "stockQty": 48
+    },
+    {
+      "id": "itm_col",
+      "orgId": "org_najd_coffee",
+      "sku": "COF-COL-1KG",
+      "name": "حبوب قهوة كولومبية سوبريمو 1 كجم",
+      "unit": "كيس",
+      "sellingPrice": 112,
+      "minAllowedPrice": 100,
+      "lastPurchaseCost": 70,
+      "lastPurchaseQty": 15,
+      "stockQty": 34
+    },
+    {
+      "id": "itm_cup",
+      "orgId": "org_najd_coffee",
+      "sku": "CUP-12OZ-500",
+      "name": "أكواب ورقية مزدوجة 12 أونص (500 حبة)",
+      "unit": "كرتون",
+      "sellingPrice": 165,
+      "minAllowedPrice": 150,
+      "lastPurchaseCost": 110,
+      "lastPurchaseQty": 10,
+      "stockQty": 18
+    },
+    {
+      "id": "itm_lid",
+      "orgId": "org_najd_coffee",
+      "sku": "LID-BLK-1000",
+      "name": "أغطية أكواب سوداء (1000 حبة)",
+      "unit": "كرتون",
+      "sellingPrice": 82,
+      "minAllowedPrice": 74,
+      "lastPurchaseCost": 52,
+      "lastPurchaseQty": 10,
+      "stockQty": 22
+    },
+    {
+      "id": "itm_milk",
+      "orgId": "org_najd_coffee",
+      "sku": "MLK-BAR-12L",
+      "name": "حليب باريستا مبخر 1 لتر (كرتون 12 حبة)",
+      "unit": "كرتون",
+      "sellingPrice": 88,
+      "minAllowedPrice": 80,
+      "lastPurchaseCost": 60,
+      "lastPurchaseQty": 20,
+      "stockQty": 40
+    },
+    {
+      "id": "itm_hub",
+      "orgId": "org_rekaz_tech",
+      "sku": "TECH-USB-C8",
+      "name": "موزع منافذ USB-C احترافي 8 في 1",
+      "unit": "قطعة",
+      "sellingPrice": 240,
+      "minAllowedPrice": 215,
+      "lastPurchaseCost": 145,
+      "lastPurchaseQty": 25,
+      "stockQty": 30
+    },
+    {
+      "id": "itm_ssd",
+      "orgId": "org_rekaz_tech",
+      "sku": "TECH-NVME-1TB",
+      "name": "قرص تخزين خارجي NVMe سعة 1 تيرابايت",
+      "unit": "قطعة",
+      "sellingPrice": 460,
+      "minAllowedPrice": 425,
+      "lastPurchaseCost": 310,
+      "lastPurchaseQty": 15,
+      "stockQty": 16
+    }
+  ],
+  "conversations": [
+    {
+      "id": "conv_sahab",
+      "orgId": "org_najd_coffee",
+      "channel": "whatsapp_sales",
+      "partyId": "cus_sahab",
+      "partyName": "مقهى السحاب",
+      "partyPhone": "+966508877661",
+      "status": "active",
+      "lastMessageAt": "2026-12-02T09:10:00Z",
+      "unreadCount": 1
+    },
+    {
+      "id": "conv_fahad",
+      "orgId": "org_najd_coffee",
+      "channel": "whatsapp_sales",
+      "partyId": "cus_fahad",
+      "partyName": "فهد الدوسري",
+      "partyPhone": "+966559988772",
+      "status": "active",
+      "lastMessageAt": "2026-12-02T08:40:00Z",
+      "unreadCount": 0
+    },
+    {
+      "id": "conv_ofoq",
+      "orgId": "org_rekaz_tech",
+      "channel": "whatsapp_sales",
+      "partyId": "cus_ofoq",
+      "partyName": "شركة أفق للأعمال",
+      "partyPhone": "+966556677889",
+      "status": "active",
+      "lastMessageAt": "2026-12-02T08:00:00Z",
+      "unreadCount": 0
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg_1",
+      "conversationId": "conv_sahab",
+      "orgId": "org_najd_coffee",
+      "sender": "customer",
+      "text": "السلام عليكم، نحتاج 15 كيس بن إثيوبي يرغاتشيف 1 كجم، تقدرون تعطونا إياه بـ 95 ريال للكيس؟",
+      "timestamp": "2026-12-02T09:05:00Z"
+    },
+    {
+      "id": "msg_2",
+      "conversationId": "conv_sahab",
+      "orgId": "org_najd_coffee",
+      "sender": "agent",
+      "text": "وعليكم السلام ورحمة الله حياكم الله في محمصة نجد. البن الإثيوبي يرغاتشيف متوفر لدينا (48 كيس بالمخزون) وسعره الأساسي 120 ر.س للكيس. للأسف ما نقدر ننزل إلى 95 ر.س لأن الحد الأدنى المعتمد للخصم هو 108 ر.س للكيس (خصم 10%). هل يناسبكم نعتمد الطلب على 108 ر.س للكيس ونصدر لكم الفاتورة ورابط السداد؟",
+      "timestamp": "2026-12-02T09:06:00Z",
+      "guardrailNote": "تم تطبيق سقف الخصم (10% · الحد الأدنى 108 ر.س/كيس)"
+    },
+    {
+      "id": "msg_3",
+      "conversationId": "conv_sahab",
+      "orgId": "org_najd_coffee",
+      "sender": "customer",
+      "text": "ممتاز، لو أخذنا 15 كيس إثيوبي على 108 ريال ومعها 2 كرتون أكواب ورقية 12 أونص بأفضل سعر مسموح، كم الإجمالي مع الضريبة؟",
+      "timestamp": "2026-12-02T09:10:00Z"
+    },
+    {
+      "id": "msg_4",
+      "conversationId": "conv_fahad",
+      "orgId": "org_najd_coffee",
+      "sender": "customer",
+      "text": "أبغى 9 أكياس قهوة كولومبية سوبريمو بأفضل خصم عندكم، وأصدر لي الفاتورة لاهنت.",
+      "timestamp": "2026-12-02T08:38:00Z"
+    },
+    {
+      "id": "msg_5",
+      "conversationId": "conv_fahad",
+      "orgId": "org_najd_coffee",
+      "sender": "agent",
+      "text": "أبشر يا أستاذ فهد، تم تطبيق الحد الأقصى للخصم المعتمد (108.89 ر.س للكيس) وإصدار الفاتورة الضريبية رقم SAL-2026-103 بإجمالي 1,127.00 ر.س شامل الضريبة. تقدر تسدد عبر الرابط أدناه:",
+      "timestamp": "2026-12-02T08:40:00Z",
+      "linkedInvoiceId": "inv_sal_103",
+      "linkedPaymentId": "pay_103",
+      "guardrailNote": "فاتورة مبيعات معتمدة ضمن ضوابط التسعير"
+    },
+    {
+      "id": "msg_6",
+      "conversationId": "conv_ofoq",
+      "orgId": "org_rekaz_tech",
+      "sender": "customer",
+      "text": "السلام عليكم، نحتاج 5 قطع موزع منافذ USB-C، كم أفضل سعر للشركات؟",
+      "timestamp": "2026-12-02T08:00:00Z"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "inv_pur_1",
+      "orgId": "org_najd_coffee",
+      "direction": "purchase",
+      "invoiceNumber": "RWD-2026-841",
+      "partyId": "sup_rawad",
+      "partyName": "شركة الرواد للبن الأخضر",
+      "issueDate": "2026-12-01",
+      "subtotal": 1580,
+      "vatAmount": 237,
+      "totalAmount": 1817,
+      "status": "pending_review",
+      "source": "whatsapp_pdf",
+      "hasVariance": true,
+      "needsHumanReview": true,
+      "reviewReason": "ارتفاع سعر حبوب قهوة إثيوبية يرغاتشيف 1 كجم بنسبة +16.18% (79 ر.س مقارنة بـ 68 ر.س سابقاً).",
+      "createdAt": "2026-12-01T09:15:00Z"
+    },
+    {
+      "id": "inv_pur_2",
+      "orgId": "org_najd_coffee",
+      "direction": "purchase",
+      "invoiceNumber": "KLF-2026-510",
+      "partyId": "sup_khaleej",
+      "partyName": "مصنع الخليج للتغليف",
+      "issueDate": "2026-12-01",
+      "subtotal": null,
+      "vatAmount": null,
+      "totalAmount": 1495,
+      "status": "pending_review",
+      "source": "whatsapp_image",
+      "hasVariance": false,
+      "needsHumanReview": true,
+      "reviewReason": "كمية صنف \"أكواب ورقية مزدوجة 12 أونص\" غير واضحة في الصورة المرفقة وتتطلب تأكيداً يدوياً.",
+      "createdAt": "2026-12-01T11:30:00Z"
+    },
+    {
+      "id": "inv_pur_3",
+      "orgId": "org_najd_coffee",
+      "direction": "purchase",
+      "invoiceNumber": "TLL-2026-399",
+      "partyId": "sup_tilal",
+      "partyName": "مؤسسة تلال الألبان",
+      "issueDate": "2026-11-29",
+      "subtotal": 1200,
+      "vatAmount": 180,
+      "totalAmount": 1380,
+      "status": "approved",
+      "source": "zatca_qr",
+      "hasVariance": false,
+      "needsHumanReview": false,
+      "createdAt": "2026-11-29T14:20:00Z"
+    },
+    {
+      "id": "inv_pur_4",
+      "orgId": "org_najd_coffee",
+      "direction": "purchase",
+      "invoiceNumber": "SHR-2026-112",
+      "partyId": "sup_sharq_roast",
+      "partyName": "شركة الشرق لمعدات التحميص والصيانة",
+      "issueDate": "2026-10-14",
+      "subtotal": 4695.65,
+      "vatAmount": 704.35,
+      "totalAmount": 5400,
+      "status": "approved",
+      "source": "whatsapp_pdf",
+      "hasVariance": false,
+      "needsHumanReview": false,
+      "createdAt": "2026-10-14T10:00:00Z"
+    },
+    {
+      "id": "inv_pur_5",
+      "orgId": "org_najd_coffee",
+      "direction": "purchase",
+      "invoiceNumber": "SHR-2026-148",
+      "partyId": "sup_sharq_roast",
+      "partyName": "شركة الشرق لمعدات التحميص والصيانة",
+      "issueDate": "2026-11-16",
+      "subtotal": 5391.3,
+      "vatAmount": 808.7,
+      "totalAmount": 6200,
+      "status": "approved",
+      "source": "whatsapp_pdf",
+      "hasVariance": false,
+      "needsHumanReview": false,
+      "createdAt": "2026-11-16T12:30:00Z"
+    },
+    {
+      "id": "inv_pur_6",
+      "orgId": "org_najd_coffee",
+      "direction": "purchase",
+      "invoiceNumber": "NKL-2026-305",
+      "partyId": "sup_nakheel_log",
+      "partyName": "مؤسسة النخيل للتبريد والخدمات اللوجستية",
+      "issueDate": "2026-10-22",
+      "subtotal": 852.17,
+      "vatAmount": 127.83,
+      "totalAmount": 980,
+      "status": "approved",
+      "source": "zatca_qr",
+      "hasVariance": false,
+      "needsHumanReview": false,
+      "createdAt": "2026-10-22T09:45:00Z"
+    },
+    {
+      "id": "inv_pur_old_2025",
+      "orgId": "org_najd_coffee",
+      "direction": "purchase",
+      "invoiceNumber": "RWD-2025-312",
+      "partyId": "sup_rawad",
+      "partyName": "شركة الرواد للبن الأخضر",
+      "issueDate": "2025-09-15",
+      "subtotal": 1100,
+      "vatAmount": 165,
+      "totalAmount": 1265,
+      "status": "approved",
+      "source": "whatsapp_pdf",
+      "hasVariance": false,
+      "needsHumanReview": false,
+      "createdAt": "2025-09-15T10:00:00Z",
+      "archivedAt": "2026-12-23T14:52:19.864Z",
+      "archiveReason": "أرشفة تلقائية (مضى أكثر من عام على التاريخ)"
+    },
+    {
+      "id": "inv_sal_old_2025",
+      "orgId": "org_najd_coffee",
+      "direction": "sales",
+      "invoiceNumber": "SAL-2025-088",
+      "partyId": "cus_sahab",
+      "partyName": "مقهى السحاب",
+      "issueDate": "2025-09-18",
+      "subtotal": 1400,
+      "vatAmount": 210,
+      "totalAmount": 1610,
+      "status": "paid",
+      "source": "sales_agent",
+      "hasVariance": false,
+      "needsHumanReview": false,
+      "createdAt": "2025-09-18T11:20:00Z",
+      "archivedAt": "2026-12-23T14:52:19.864Z",
+      "archiveReason": "أرشفة تلقائية (مضى أكثر من عام على التاريخ)"
+    },
+    {
+      "id": "inv_sal_101",
+      "orgId": "org_najd_coffee",
+      "direction": "sales",
+      "invoiceNumber": "SAL-2026-101",
+      "partyId": "cus_sara",
+      "partyName": "سارة القحطاني",
+      "issueDate": "2026-12-01",
+      "subtotal": 1200,
+      "vatAmount": 180,
+      "totalAmount": 1380,
+      "status": "paid",
+      "source": "sales_agent",
+      "hasVariance": false,
+      "needsHumanReview": false,
+      "paymentLinkUrl": "https://pay.madar.sa/inv/SAL-2026-101",
+      "createdAt": "2026-12-01T10:05:00Z"
+    },
+    {
+      "id": "inv_sal_102",
+      "orgId": "org_najd_coffee",
+      "direction": "sales",
+      "invoiceNumber": "SAL-2026-102",
+      "partyId": "cus_sahab",
+      "partyName": "مقهى السحاب",
+      "issueDate": "2026-12-01",
+      "subtotal": 1500,
+      "vatAmount": 225,
+      "totalAmount": 1725,
+      "status": "paid",
+      "source": "sales_agent",
+      "hasVariance": false,
+      "needsHumanReview": false,
+      "paymentLinkUrl": "https://pay.madar.sa/inv/SAL-2026-102",
+      "createdAt": "2026-12-01T13:10:00Z"
+    },
+    {
+      "id": "inv_sal_103",
+      "orgId": "org_najd_coffee",
+      "direction": "sales",
+      "invoiceNumber": "SAL-2026-103",
+      "partyId": "cus_fahad",
+      "partyName": "فهد الدوسري",
+      "issueDate": "2026-12-02",
+      "dueDate": "2026-12-16",
+      "collectionStage": "overdue_followup",
+      "nextReminderDate": "2026-12-22",
+      "subtotal": 980,
+      "vatAmount": 147,
+      "totalAmount": 1127,
+      "status": "awaiting_payment",
+      "source": "sales_agent",
+      "hasVariance": false,
+      "needsHumanReview": false,
+      "paymentLinkUrl": "https://pay.madar.sa/inv/SAL-2026-103",
+      "createdAt": "2026-12-02T08:40:00Z"
+    },
+    {
+      "id": "inv_sal_104",
+      "orgId": "org_najd_coffee",
+      "direction": "sales",
+      "invoiceNumber": "SAL-2026-104",
+      "partyId": "cus_sara",
+      "partyName": "سارة القحطاني",
+      "issueDate": "2026-12-02",
+      "subtotal": 1300,
+      "vatAmount": 195,
+      "totalAmount": 1495,
+      "status": "paid",
+      "source": "sales_agent",
+      "hasVariance": false,
+      "needsHumanReview": false,
+      "paymentLinkUrl": "https://pay.madar.sa/inv/SAL-2026-104",
+      "createdAt": "2026-12-02T09:15:00Z"
+    },
+    {
+      "id": "inv_sal_105",
+      "orgId": "org_najd_coffee",
+      "direction": "sales",
+      "invoiceNumber": "SAL-2026-105",
+      "partyId": "cus_sahab",
+      "partyName": "مقهى السحاب",
+      "issueDate": "2026-12-10",
+      "dueDate": "2026-12-22",
+      "collectionStage": "due_day_link",
+      "nextReminderDate": "2026-12-22",
+      "subtotal": 7500,
+      "vatAmount": 1125,
+      "totalAmount": 8625,
+      "status": "awaiting_payment",
+      "source": "sales_agent",
+      "hasVariance": false,
+      "needsHumanReview": false,
+      "paymentLinkUrl": "https://pay.madar.sa/inv/SAL-2026-105",
+      "createdAt": "2026-12-10T10:30:00Z"
+    },
+    {
+      "id": "inv_sal_106",
+      "orgId": "org_najd_coffee",
+      "direction": "sales",
+      "invoiceNumber": "SAL-2026-106",
+      "partyId": "cus_sara",
+      "partyName": "سارة القحطاني",
+      "issueDate": "2026-12-14",
+      "dueDate": "2026-12-26",
+      "collectionStage": "pre_due_gentle",
+      "nextReminderDate": "2026-12-25",
+      "subtotal": 5000,
+      "vatAmount": 750,
+      "totalAmount": 5750,
+      "status": "awaiting_payment",
+      "source": "sales_agent",
+      "hasVariance": false,
+      "needsHumanReview": false,
+      "paymentLinkUrl": "https://pay.madar.sa/inv/SAL-2026-106",
+      "createdAt": "2026-12-14T11:00:00Z"
+    },
+    {
+      "id": "inv_rkz_1",
+      "orgId": "org_rekaz_tech",
+      "direction": "purchase",
+      "invoiceNumber": "TEC-2026-201",
+      "partyId": "sup_dist_riyadh",
+      "partyName": "موزع التقنية الحديثة - جدة",
+      "issueDate": "2026-12-01",
+      "subtotal": 3900,
+      "vatAmount": 585,
+      "totalAmount": 4485,
+      "status": "pending_review",
+      "source": "whatsapp_pdf",
+      "hasVariance": true,
+      "needsHumanReview": true,
+      "reviewReason": "ارتفاع سعر موزع USB-C إلى 165 ر.س بدلاً من 145 ر.س (+13.79%).",
+      "createdAt": "2026-12-01T12:00:00Z"
+    },
+    {
+      "id": "inv_rkz_sal_101",
+      "orgId": "org_rekaz_tech",
+      "direction": "sales",
+      "invoiceNumber": "SAL-RKZ-101",
+      "partyId": "cus_ofoq",
+      "partyName": "شركة أفق للأعمال",
+      "issueDate": "2026-12-08",
+      "dueDate": "2026-12-20",
+      "collectionStage": "overdue_followup",
+      "nextReminderDate": "2026-12-22",
+      "subtotal": 3600,
+      "vatAmount": 540,
+      "totalAmount": 4140,
+      "status": "awaiting_payment",
+      "source": "sales_agent",
+      "hasVariance": false,
+      "needsHumanReview": false,
+      "paymentLinkUrl": "https://pay.madar.sa/inv/SAL-RKZ-101",
+      "createdAt": "2026-12-08T14:00:00Z"
+    }
+  ],
+  "invoiceItems": [
+    {
+      "id": "ii_1",
+      "invoiceId": "inv_pur_1",
+      "orgId": "org_najd_coffee",
+      "itemId": "itm_eth",
+      "description": "حبوب قهوة إثيوبية يرغاتشيف 1 كجم",
+      "quantity": 20,
+      "unitPrice": 79,
+      "previousUnitPrice": 68,
+      "previousQty": 20,
+      "priceVariancePct": 16.18,
+      "lineTotal": 1580
+    },
+    {
+      "id": "ii_2",
+      "invoiceId": "inv_pur_2",
+      "orgId": "org_najd_coffee",
+      "itemId": "itm_cup",
+      "description": "أكواب ورقية مزدوجة 12 أونص (500 حبة)",
+      "quantity": null,
+      "unitPrice": 110,
+      "previousUnitPrice": 110,
+      "previousQty": 10,
+      "lineTotal": null,
+      "unclearField": "الكمية مطموسة في الصورة المرسلة عبر واتساب"
+    },
+    {
+      "id": "ii_3",
+      "invoiceId": "inv_pur_2",
+      "orgId": "org_najd_coffee",
+      "itemId": "itm_lid",
+      "description": "أغطية أكواب سوداء (1000 حبة)",
+      "quantity": 5,
+      "unitPrice": 52,
+      "previousUnitPrice": 52,
+      "previousQty": 10,
+      "qtyVariancePct": -50,
+      "lineTotal": 260
+    },
+    {
+      "id": "ii_4",
+      "invoiceId": "inv_pur_3",
+      "orgId": "org_najd_coffee",
+      "itemId": "itm_milk",
+      "description": "حليب باريستا مبخر 1 لتر (كرتون 12 حبة)",
+      "quantity": 20,
+      "unitPrice": 60,
+      "previousUnitPrice": 60,
+      "previousQty": 20,
+      "priceVariancePct": 0,
+      "lineTotal": 1200
+    },
+    {
+      "id": "ii_s1",
+      "invoiceId": "inv_sal_101",
+      "orgId": "org_najd_coffee",
+      "itemId": "itm_eth",
+      "description": "حبوب قهوة إثيوبية يرغاتشيف 1 كجم",
+      "quantity": 10,
+      "unitPrice": 120,
+      "lineTotal": 1200
+    },
+    {
+      "id": "ii_s2",
+      "invoiceId": "inv_sal_102",
+      "orgId": "org_najd_coffee",
+      "itemId": "itm_cup",
+      "description": "أكواب ورقية مزدوجة 12 أونص (500 حبة)",
+      "quantity": 10,
+      "unitPrice": 150,
+      "lineTotal": 1500
+    },
+    {
+      "id": "ii_s3",
+      "invoiceId": "inv_sal_103",
+      "orgId": "org_najd_coffee",
+      "itemId": "itm_col",
+      "description": "حبوب قهوة كولومبية سوبريمو 1 كجم",
+      "quantity": 9,
+      "unitPrice": 108.89,
+      "lineTotal": 980
+    },
+    {
+      "id": "ii_s4",
+      "orgId": "org_najd_coffee",
+      "invoiceId": "inv_sal_104",
+      "itemId": "itm_eth",
+      "description": "حبوب قهوة إثيوبية يرغاتشيف 1 كجم",
+      "quantity": 12,
+      "unitPrice": 108.33,
+      "lineTotal": 1300
+    },
+    {
+      "id": "ii_rkz_1",
+      "invoiceId": "inv_rkz_1",
+      "orgId": "org_rekaz_tech",
+      "itemId": "itm_hub",
+      "description": "موزع منافذ USB-C احترافي 8 في 1",
+      "quantity": 20,
+      "unitPrice": 165,
+      "previousUnitPrice": 145,
+      "priceVariancePct": 13.79,
+      "lineTotal": 3300
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay_101",
+      "orgId": "org_najd_coffee",
+      "invoiceId": "inv_sal_101",
+      "invoiceNumber": "SAL-2026-101",
+      "partyName": "سارة القحطاني",
+      "method": "mada",
+      "grossAmount": 1380,
+      "gatewayFee": 13.8,
+      "feeVat": 2.07,
+      "netExpected": 1364.13,
+      "status": "settled",
+      "paidAt": "2026-12-01T10:12:00Z",
+      "settlementBatchRef": "BATCH-DEC01-MADA"
+    },
+    {
+      "id": "pay_102",
+      "orgId": "org_najd_coffee",
+      "invoiceId": "inv_sal_102",
+      "invoiceNumber": "SAL-2026-102",
+      "partyName": "مقهى السحاب",
+      "method": "tabby",
+      "grossAmount": 1725,
+      "gatewayFee": 112.13,
+      "feeVat": 16.82,
+      "netExpected": 1596.05,
+      "status": "settled",
+      "paidAt": "2026-12-01T13:20:00Z",
+      "settlementBatchRef": "BATCH-DEC01-TABBY"
+    },
+    {
+      "id": "pay_104",
+      "orgId": "org_najd_coffee",
+      "invoiceId": "inv_sal_104",
+      "invoiceNumber": "SAL-2026-104",
+      "partyName": "سارة القحطاني",
+      "method": "payment_link",
+      "grossAmount": 1495,
+      "gatewayFee": 33.89,
+      "feeVat": 5.08,
+      "netExpected": 1456.03,
+      "status": "paid_unsettled",
+      "paidAt": "2026-12-02T09:20:00Z",
+      "settlementBatchRef": "BATCH-DEC02-A"
+    },
+    {
+      "id": "pay_103",
+      "orgId": "org_najd_coffee",
+      "invoiceId": "inv_sal_103",
+      "invoiceNumber": "SAL-2026-103",
+      "partyName": "فهد الدوسري",
+      "method": "payment_link",
+      "grossAmount": 1127,
+      "gatewayFee": 25.79,
+      "feeVat": 3.87,
+      "netExpected": 1097.34,
+      "status": "pending"
+    },
+    {
+      "id": "pay_105",
+      "orgId": "org_najd_coffee",
+      "invoiceId": "inv_sal_105",
+      "invoiceNumber": "SAL-2026-105",
+      "partyName": "مقهى السحاب",
+      "method": "bank_transfer",
+      "grossAmount": 8625,
+      "gatewayFee": 0,
+      "feeVat": 0,
+      "netExpected": 8625,
+      "status": "pending"
+    },
+    {
+      "id": "pay_106",
+      "orgId": "org_najd_coffee",
+      "invoiceId": "inv_sal_106",
+      "invoiceNumber": "SAL-2026-106",
+      "partyName": "سارة القحطاني",
+      "method": "payment_link",
+      "grossAmount": 5750,
+      "gatewayFee": 127.5,
+      "feeVat": 19.13,
+      "netExpected": 5603.37,
+      "status": "pending"
+    },
+    {
+      "id": "pay_old_2025",
+      "orgId": "org_najd_coffee",
+      "invoiceId": "inv_sal_old_2025",
+      "invoiceNumber": "SAL-2025-088",
+      "partyName": "مقهى السحاب",
+      "method": "mada",
+      "grossAmount": 1610,
+      "gatewayFee": 16.1,
+      "feeVat": 2.42,
+      "netExpected": 1591.48,
+      "status": "settled",
+      "paidAt": "2025-09-18T11:30:00Z",
+      "settlementBatchRef": "BATCH-SEP25-MADA"
+    },
+    {
+      "id": "pay_rkz_101",
+      "orgId": "org_rekaz_tech",
+      "invoiceId": "inv_rkz_sal_101",
+      "invoiceNumber": "SAL-RKZ-101",
+      "partyName": "شركة أفق للأعمال",
+      "method": "bank_transfer",
+      "grossAmount": 4140,
+      "gatewayFee": 0,
+      "feeVat": 0,
+      "netExpected": 4140,
+      "status": "pending"
+    }
+  ],
+  "bankTransactions": [
+    {
+      "id": "bank_101",
+      "orgId": "org_najd_coffee",
+      "bankName": "مصرف الراجحي",
+      "reference": "FT-261201-01",
+      "valueDate": "2026-12-01",
+      "description": "إيداع تسوية مدى BATCH-DEC01-MADA",
+      "creditAmount": 1364.13,
+      "status": "matched"
+    },
+    {
+      "id": "bank_102",
+      "orgId": "org_najd_coffee",
+      "bankName": "مصرف الراجحي",
+      "reference": "FT-261201-02",
+      "valueDate": "2026-12-01",
+      "description": "تسوية تابي BATCH-DEC01-TABBY",
+      "creditAmount": 1577.55,
+      "status": "exception"
+    },
+    {
+      "id": "bank_103",
+      "orgId": "org_najd_coffee",
+      "bankName": "مصرف الراجحي",
+      "reference": "FT-261202-88",
+      "valueDate": "2026-12-02",
+      "description": "حوالة واردة - مؤسسة آفاق للتجارة (بدون رقم فاتورة)",
+      "creditAmount": 3450,
+      "status": "exception"
+    },
+    {
+      "id": "bank_104",
+      "orgId": "org_najd_coffee",
+      "bankName": "مصرف الراجحي",
+      "reference": "FT-261222-7741",
+      "valueDate": "2026-12-22",
+      "description": "حوالة بنكية واردة — مقهى السحاب سداد SAL-2026-105",
+      "creditAmount": 8625,
+      "status": "exception"
+    },
+    {
+      "id": "bank_old_2025",
+      "orgId": "org_najd_coffee",
+      "bankName": "مصرف الراجحي",
+      "reference": "FT-250918-12",
+      "valueDate": "2025-09-18",
+      "description": "إيداع تسوية مدى BATCH-SEP25-MADA",
+      "creditAmount": 1591.48,
+      "status": "matched"
+    },
+    {
+      "id": "bank_rkz_1",
+      "orgId": "org_rekaz_tech",
+      "bankName": "البنك الأهلي السعودي (SNB)",
+      "reference": "FT-261222-9102",
+      "valueDate": "2026-12-22",
+      "description": "حوالة واردة — شركة أفق للأعمال SAL-RKZ-101",
+      "creditAmount": 4140,
+      "status": "unmatched"
+    }
+  ],
+  "reconciliations": [
+    {
+      "id": "rec_bank_101",
+      "orgId": "org_najd_coffee",
+      "paymentId": "pay_101",
+      "bankTransactionId": "bank_101",
+      "currency": "SAR",
+      "exchangeRateToSar": 1,
+      "originalBankCredit": 1364.13,
+      "grossAmount": 1380,
+      "gatewayFee": 13.8,
+      "feeVat": 2.07,
+      "netExpected": 1364.13,
+      "bankCredit": 1364.13,
+      "variance": 0,
+      "status": "matched"
+    },
+    {
+      "id": "rec_bank_102",
+      "orgId": "org_najd_coffee",
+      "paymentId": "pay_102",
+      "bankTransactionId": "bank_102",
+      "currency": "SAR",
+      "exchangeRateToSar": 1,
+      "originalBankCredit": 1577.55,
+      "grossAmount": 1725,
+      "gatewayFee": 112.13,
+      "feeVat": 16.82,
+      "netExpected": 1596.05,
+      "bankCredit": 1577.55,
+      "variance": -18.5,
+      "status": "fee_variance"
+    },
+    {
+      "id": "rec_bank_103",
+      "orgId": "org_najd_coffee",
+      "bankTransactionId": "bank_103",
+      "currency": "SAR",
+      "exchangeRateToSar": 1,
+      "originalBankCredit": 3450,
+      "grossAmount": 3450,
+      "gatewayFee": 0,
+      "feeVat": 0,
+      "netExpected": 3450,
+      "bankCredit": 3450,
+      "variance": 3450,
+      "status": "unmatched"
+    },
+    {
+      "id": "rec_bank_104",
+      "orgId": "org_najd_coffee",
+      "bankTransactionId": "bank_104",
+      "currency": "SAR",
+      "exchangeRateToSar": 1,
+      "originalBankCredit": 8625,
+      "grossAmount": 8625,
+      "gatewayFee": 0,
+      "feeVat": 0,
+      "netExpected": 8625,
+      "bankCredit": 8625,
+      "variance": 8625,
+      "status": "unmatched"
+    },
+    {
+      "id": "rec_bank_old_2025",
+      "orgId": "org_najd_coffee",
+      "paymentId": "pay_old_2025",
+      "bankTransactionId": "bank_old_2025",
+      "currency": "SAR",
+      "exchangeRateToSar": 1,
+      "originalBankCredit": 1591.48,
+      "grossAmount": 1610,
+      "gatewayFee": 16.1,
+      "feeVat": 2.42,
+      "netExpected": 1591.48,
+      "bankCredit": 1591.48,
+      "variance": 0,
+      "status": "matched",
+      "archivedAt": "2026-12-23T14:52:19.864Z",
+      "archiveReason": "أرشفة تلقائية (مطابقة بنكية أقدم من عام)"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "alt_1",
+      "orgId": "org_najd_coffee",
+      "type": "price_hike",
+      "severity": "high",
+      "title": "ارتفاع سعر بن إثيوبي بنسبة 16.2% في فاتورة الرواد",
+      "description": "سعر الوحدة ارتفع من 68.00 ر.س إلى 79.00 ر.س في الفاتورة RWD-2026-841 (أثر إضافي +220 ر.س).",
+      "entityType": "invoice",
+      "entityId": "inv_pur_1",
+      "status": "open",
+      "amountImpact": 220,
+      "createdAt": "2026-12-01T09:16:00Z"
+    },
+    {
+      "id": "alt_2",
+      "orgId": "org_najd_coffee",
+      "type": "unclear_invoice",
+      "severity": "high",
+      "title": "حقل كمية غير مقروء في فاتورة مصنع الخليج للتغليف",
+      "description": "الكمية في سطر \"أكواب ورقية مزدوجة\" مطموسة بالصورة. يتطلب إدخالاً وتأكيداً يدوياً دون تخمين.",
+      "entityType": "invoice",
+      "entityId": "inv_pur_2",
+      "status": "open",
+      "amountImpact": 1495,
+      "createdAt": "2026-12-01T11:31:00Z"
+    },
+    {
+      "id": "alt_3",
+      "orgId": "org_najd_coffee",
+      "type": "unmatched_deposit",
+      "severity": "high",
+      "title": "إيداع بنكي غير مطابق بقيمة 3,450.00 ر.س",
+      "description": "وصلت حوالة من مؤسسة آفاق للتجارة (FT-261202-88) ولا توجد فاتورة مبيعات أو دفعة مطابقة لها.",
+      "entityType": "reconciliation",
+      "entityId": "rec_bank_103",
+      "status": "open",
+      "amountImpact": 3450,
+      "createdAt": "2026-12-02T07:45:00Z"
+    },
+    {
+      "id": "alt_4",
+      "orgId": "org_najd_coffee",
+      "type": "fee_variance",
+      "severity": "medium",
+      "title": "فرق رسوم بوابة دفع تابي بمقدار 18.50 ر.س",
+      "description": "المبلغ المودع بالبنك (1,587.11 ر.س) أقل من الصافي المتوقع (1,605.61 ر.س) بعد خصم 6.5% + ضريبة الرسوم.",
+      "entityType": "reconciliation",
+      "entityId": "rec_bank_102",
+      "status": "open",
+      "amountImpact": 18.5,
+      "createdAt": "2026-12-01T18:00:00Z"
+    },
+    {
+      "id": "alt_rkz_1",
+      "orgId": "org_rekaz_tech",
+      "type": "price_hike",
+      "severity": "high",
+      "title": "ارتفاع سعر موزع USB-C بنسبة 13.8%",
+      "description": "سعر المورد الجديد 165.00 ر.س مقارنة بـ 145.00 ر.س في آخر توريد.",
+      "entityType": "invoice",
+      "entityId": "inv_rkz_1",
+      "status": "open",
+      "amountImpact": 400,
+      "createdAt": "2026-12-01T12:05:00Z"
+    }
+  ],
+  "whatsappReportDispatches": [
+    {
+      "id": "wrd_seed_1",
+      "orgId": "org_najd_coffee",
+      "triggeredBy": "auto_scheduler",
+      "frequency": "daily",
+      "recipientName": "خالد السبيعي (المدير المالي)",
+      "recipientPhone": "+966501234567",
+      "scheduledSlotKey": "daily:2026-12-06@08:30",
+      "sentAt": "2026-12-06T05:30:00Z",
+      "deliveryChannel": "simulated_preview",
+      "status": "delivered",
+      "messageText": "📊 *تقرير الأداء المالي اليومي — محمصة ومقهى نجد المختص*\n• المبيعات المسجلة: 4,980.00 ر.س (3 من 4 طلبات مدفوعة)\n• المشتريات والتنبيهات: 2,780.00 ر.س · 4 تنبيهات مفتوحة\n• المطابقة البنكية: 3,468.50 ر.س غير مطابقة (2 حركات)\n• استهلاك الميزانية: 61.1% (بند متجاوز: البن الأخضر والمواد الخام)"
+    }
+  ],
+  "collectionLogs": [
+    {
+      "id": "clog_seed_1",
+      "orgId": "org_najd_coffee",
+      "invoiceId": "inv_sal_103",
+      "invoiceNumber": "SAL-2026-103",
+      "customerName": "فهد الدوسري",
+      "customerPhone": "+966559988772",
+      "eventType": "reminder_sent",
+      "stage": "overdue_followup",
+      "channel": "whatsapp",
+      "messageText": "مرحباً فهد الدوسري، تذكير مهني باستحقاق الفاتورة SAL-2026-103 بمبلغ 1,127.00 ر.س. تفضل رابط الدفع الفوري: https://pay.madar.sa/inv/SAL-2026-103",
+      "scheduledNextDate": "2026-12-22",
+      "amountSar": 1127,
+      "createdAt": "2026-12-20T09:00:00Z"
+    }
+  ]
+}

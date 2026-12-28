@@ -1,0 +1,6 @@
+{
+  "name": "مدار — مساعد المالية والعمليات للمنشآت",
+  "description": "منصة ذكية موحدة لإدارة فواتير المشتريات عبر واتساب، وكيل المبيعات المحادثاتي، والمطابقة البنكية الذكية للمنشآت الصغيرة والمتوسطة في السعودية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
